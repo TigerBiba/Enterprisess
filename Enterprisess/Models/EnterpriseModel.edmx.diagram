@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="61cb46b4f2604035ae896937c03fb6c0" Name="Diagram1">
+        <EntityTypeShape EntityType="EnterpriseBdModel.BillOfMaterials" Width="1.5" PointX="3" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Clients" Width="1.5" PointX="3.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Departaments" Width="1.5" PointX="3.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Employees" Width="1.5" PointX="6" PointY="14.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Equipments" Width="1.5" PointX="6" PointY="19.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.EquipmentStatuses" Width="1.5" PointX="3.75" PointY="20" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Materials" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.OrderAssignments" Width="1.5" PointX="8.25" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Posts" Width="1.5" PointX="3.75" PointY="15.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.ProductionOrders" Width="1.5" PointX="6" PointY="6.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Products" Width="1.5" PointX="0.75" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Purchase" Width="1.5" PointX="0.75" PointY="13.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.PurchaseMaterial" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Rates" Width="1.5" PointX="3.75" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Statuses" Width="1.5" PointX="3.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Suppliers" Width="1.5" PointX="1.5" PointY="16.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriseBdModel.Units" Width="1.5" PointX="1.5" PointY="10.125" IsExpanded="true" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_BillOfMaterials_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_BillOfMaterials_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_ProductionOrders_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_Employees_Departaments" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_Employees_Posts" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_Employees_Rates" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_OrderAssignments_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_Equipments_EquipmentStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_OrderAssignments_Equipments" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_Materials_Units" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_PurchaseMaterial_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_OrderAssignments_ProductionOrders" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_ProductionOrders_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_ProductionOrders_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_Purchase_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriseBdModel.FK_PurchaseMaterial_Purchase" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
